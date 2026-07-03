@@ -11,7 +11,7 @@ Hybrid dense + sparse retrieval with multilingual reranking, evaluated end-to-en
 | Hit Rate @ 5 | 80.3% |
 | Hit Rate @ 1 | 54.7% |
 | MRR @ 10 | 65.9% |
-| Faithfulness (ragas) | — |
+| Faithfulness (ragas) | **86.3%** |
 
 Evaluated on 117 Vietnamese test queries over 1,107 chunks from university PDF regulations.
 
