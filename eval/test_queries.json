@@ -1,0 +1,2107 @@
+[
+  {
+    "question": "Ai là người chịu trách nhiệm chính cho các hoạt động của BLL CSV?",
+    "question_raw": "Ai là đơn vị đầu mối phụ trách hoạt động của BLL CSV?",
+    "answer": "Là đơn vị đầu mối phụ trách hoạt động của BLL CSV.",
+    "type": "factoid",
+    "relevant_ids": [
+      "3c23aae4076dde05"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "question": "Chịu trách nhiệm cụ thể của giảng viên hướng dẫn là gì?",
+    "question_raw": "Nhiệm vụ cụ thể của CVHT là gì?",
+    "answer": "CVHT theo dõi, nắm bắt tình hình của lớp, SV; kịp thời đề xuất biện pháp xử lý đối với những tình huống phát sinh trong quá trình đào tạo; cung cấp thông tin và ý kiến làm cơ sở cho công tác đánh giá hàng năm, xem xét khen thưởng, kỷ luật SV.",
+    "type": "factoid",
+    "relevant_ids": [
+      "3e93cbdc14397f1d"
+    ],
+    "sources": [
+      {
+        "source": "18.-QD-ban-hanh-Quy-dinh-Co-van-hoc-tap.signed.signed.signed.signed.signed.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "question": "Nếu em muốn ở ký túc xá trong kỳ tới, thì em cần phải làm theo những điều kiện gì?",
+    "question_raw": "Nếu sinh viên muốn sống nội trú trong kỳ tới, thì họ cần phải tuân thủ những quy định nào?",
+    "answer": "Phải hợp với CSDT phê duyệt bô tiêu chí, tiếp nhận và sắp xếp sinh viên nội trú trong kỳ tới theo quy định, hướng dẫn của ĐHQG-HCM.",
+    "type": "conditional",
+    "relevant_ids": [
+      "f69b2db2cdbfbc49"
+    ],
+    "sources": [
+      {
+        "source": "20.-2019-Quy-che-CTSV-DHQG-HCM.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "question": "Nếu lớp có ít nhất 2/3 số sinh viên tham gia, thì hội nghị có thể tiến hành xem xét kết quả rèn luyện không?",
+    "question_raw": "Nếu có từ 2/3 tổng số sinh viên của lớp tham dự hội nghị, thì hội nghị có thể họp xét kết quả rèn luyện không?",
+    "answer": "Hội nghị cấp lớp chỉ họp xét kết quả rèn luyện khi có từ 2/3 tổng số sinh viên của lớp tham dự.",
+    "type": "conditional",
+    "relevant_ids": [
+      "bf6d8f9366c22f17"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "question": "Có những hành động nào bị xem là vi phạm quy định trong khu vực trường học?",
+    "question_raw": "Hành vi nào bị coi là không tuân thủ quy định trong khuôn viên trường?",
+    "answer": "Đưa người lạ vào trường, thư viện, phòng lab, lớp học không xin phép; Không tuân thủ đeo thẻ SV trong khuôn viên trường; Có thái độ ứng xử không chuẩn mực với các đơn vị chức năng liên quan.",
+    "type": "factoid",
+    "relevant_ids": [
+      "00482df84847edf3"
+    ],
+    "sources": [
+      {
+        "source": "3.-Phu-luc-1-30122022-Signed-2.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "question": "Mình phải thực hiện những bước nào để có cơ hội nhận học bổng cho chương trình 2+2?",
+    "question_raw": "Mình cần làm gì để được xét học bổng khi học chương trình liên kết 2+2?",
+    "answer": "Sinh viên được xét học bổng tối đa 04 học kỳ chính và 01 học kỳ hè theo đúng tiến độ chương trình đào tạo chuẩn của khóa trúng tuyển.",
+    "type": "procedural",
+    "relevant_ids": [
+      "d5a0447b49dc7a72"
+    ],
+    "sources": [
+      {
+        "source": "16.-Quy-dinh-xet-cap-hoc-bong-tai-Truong-DHQT-Signed-4.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "question": "Mình cần chuẩn bị những gì để có thể sắp xếp một buổi họp lớp?",
+    "question_raw": "Mình cần làm gì để có thể tổ chức họp lớp?",
+    "answer": "Được đăng ký phòng để tổ chức họp lớp.",
+    "type": "procedural",
+    "relevant_ids": [
+      "87e96c69bf30d10a"
+    ],
+    "sources": [
+      {
+        "source": "18.-QD-ban-hanh-Quy-dinh-Co-van-hoc-tap.signed.signed.signed.signed.signed.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "question": "Nếu tất cả các thành viên trong lớp đều có quan điểm như nhau thì ai sẽ là người đưa ra quyết định?",
+    "question_raw": "Nếu ý kiến của các thành viên trong Hội nghị cấp lớp ngang nhau thì quyết định sẽ thuộc về ai?",
+    "answer": "Ý kiến quyết định là của CVHT.",
+    "type": "conditional",
+    "relevant_ids": [
+      "8385a4d91bced76a"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "question": "Nếu không tốt nghiệp, sinh viên sẽ nhận được giấy tờ gì?",
+    "question_raw": "Sinh viên sẽ được cấp chứng nhận gì nếu không tốt nghiệp?",
+    "answer": "Sinh viên không tốt nghiệp được cấp chứng nhận về các học phần đã tích luỹ trong chương trình đào tạo của Trường.",
+    "type": "factoid",
+    "relevant_ids": [
+      "8bec127e453f357f"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "question": "Các nguyên tắc nào được nhắc đến trong việc tổ chức dạy và học?",
+    "question_raw": "Nguyên tắc nào được đề cập trong tổ chức giảng dạy và học tập?",
+    "answer": "Phát huy năng lực chuyên môn và trách nhiệm nghề nghiệp của đội ngũ giảng viên, phù hợp với quy định về chế độ làm việc của giảng viên; Phát huy vai trò chủ động đồng thời đề cao trách nhiệm của sinh viên, tạo điều kiện và động lực để sinh viên nỗ lực học tập; giữ vững kỷ cương học đường, nâng cao chất lượng và hiệu quả đào tạo.",
+    "type": "factoid",
+    "relevant_ids": [
+      "c4252fc97a559c42"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "question": "Mình cần thực hiện những bước gì để tạo danh sách sinh viên đủ điều kiện nhận HBHT và gửi cho Hội đồng xét duyệt HBKKHT?",
+    "question_raw": "Tôi cần làm gì để tổng hợp danh sách sinh viên đạt HBHT và trình Hội đồng xét cấp HBKKHT?",
+    "answer": "Trong vòng 07 ngày làm việc sau thời hạn giải quyết thắc mắc (nếu có), P.ĐTĐH tổng hợp danh sách, trình Hội đồng xét cấp HBKKHT.",
+    "type": "procedural",
+    "relevant_ids": [
+      "e3da532bc650e485"
+    ],
+    "sources": [
+      {
+        "source": "16.-Quy-dinh-xet-cap-hoc-bong-tai-Truong-DHQT-Signed-4.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "question": "Thời điểm chính xác mà giám thị lập biên bản xử lý là vào lúc nào?",
+    "question_raw": "Biên bản xử lý của cán bộ coi thi được lập vào lúc mấy giờ và phút?",
+    "answer": "Biên bản được lập xong vào lúc ............giờ............phút cùng ngày.",
+    "type": "factoid",
+    "relevant_ids": [
+      "da9b581de457c714"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "question": "Mình muốn hỏi là làm thế nào để tiến hành việc miễn nhiệm và bầu lại Ban cán sự lớp?",
+    "question_raw": "Cách thực hiện quy trình miễn nhiệm và bầu kiện toàn Ban cán sự lớp như thế nào?",
+    "answer": "Tập thể lớp đã thảo luận và biểu quyết kết quả miễn nhiệm và bầu kiện toàn Ban cán sự lớp nhiệm kỳ năm học 20…-20…",
+    "type": "procedural",
+    "relevant_ids": [
+      "5e381b4ee168101c"
+    ],
+    "sources": [
+      {
+        "source": "14.-Quy-dinh-doi-voi-Ban-can-su-lop-nam-2025-final-Signed-4.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "question": "Nếu mình đi hiến máu tình nguyện và có giấy chứng nhận, thì mình sẽ được cộng thêm bao nhiêu điểm trong học tập?",
+    "question_raw": "Nếu sinh viên tham gia hiến máu tình nguyện và có giấy chứng nhận thì họ sẽ được cộng thêm bao nhiêu điểm?",
+    "answer": "+10",
+    "type": "conditional",
+    "relevant_ids": [
+      "a2afe9ba528f4ba2"
+    ],
+    "sources": [
+      {
+        "source": "4.-Phu-luc-II-Tieu-chi-va-Khung-DRL-Signed-3.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question": "Nếu sinh viên tuân thủ đầy đủ các bước và tiêu chuẩn đánh giá, thì họ sẽ được bảo đảm điều gì?",
+    "question_raw": "Nếu sinh viên thực hiện nghiêm túc quy trình và các tiêu chí đánh giá, thì điều gì sẽ đảm bảo cho sinh viên đó?",
+    "answer": "Đảm bảo khách quan, công khai, công bằng, chính xác.",
+    "type": "conditional",
+    "relevant_ids": [
+      "42890ade3a18b224"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "question": "Sinh viên ở ký túc xá cần làm gì để tuân theo quy định trong thời gian thực tập tại khu nội trú của ĐHQG-HCM?",
+    "question_raw": "Thủ tục để sinh viên nội trú thực hiện quy định như thế nào trong kỳ thực tập tại khu nội trú của ĐHQG-HCM?",
+    "answer": "Thực hiện các loại hình bồi dưỡng cho sinh viên nội trú trong kỳ thực tập theo nguyện vọng của sinh viên học tập tại Khu nội trú ĐHQG-HCM.",
+    "type": "procedural",
+    "relevant_ids": [
+      "f69b2db2cdbfbc49"
+    ],
+    "sources": [
+      {
+        "source": "20.-2019-Quy-che-CTSV-DHQG-HCM.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "question": "Ai là người tham gia thường xuyên trong Hội đồng khen thưởng và kỷ luật sinh viên của Trường?",
+    "question_raw": "Thành phần nào là ủy viên thường trực của Hội đồng khen thưởng và kỷ luật sinh viên cấp Trường?",
+    "answer": "Ủy viên thường trực: Trưởng phòng Phòng Công tác Sinh viên;",
+    "type": "procedural",
+    "relevant_ids": [
+      "0eded34390055434"
+    ],
+    "sources": [
+      {
+        "source": "2.-Quyet-dinh-dieu-chinh-Quy-che-CTSV-09_1_25-Signed-4.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question": "Có những tiêu chí nào để xác định năm học của sinh viên?",
+    "question_raw": "Sinh viên được xếp trình độ năm học dựa vào những yếu tố nào?",
+    "answer": "Sinh viên được xếp trình độ năm học căn cứ số tín chỉ tích lũy được từ đầu khóa học (gọi tắt là N) và số tín chỉ trung bình một năm học theo kế hoạch học tập chuẩn (gọi tắt là M).",
+    "type": "factoid",
+    "relevant_ids": [
+      "f25c27092415be40"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "question": "Làm sao để mình có thể phục vụ sinh viên một cách hiệu quả nhất?",
+    "question_raw": "Cách thức để đảm bảo phục vụ tốt nhất cho sinh viên là gì?",
+    "answer": "Td chuc khrio s6t ]i ki6n sinh viOn nham dim b6o phuc vu t6t nh6t cho sinh vi€n.",
+    "type": "procedural",
+    "relevant_ids": [
+      "5ca618925cabc6e0"
+    ],
+    "sources": [
+      {
+        "source": "20.-2019-Quy-che-CTSV-DHQG-HCM.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "question": "Làm thế nào để tạo ra các quy tắc và tiêu chuẩn cho việc quản lý sinh viên ở ĐHQG-HCM?",
+    "question_raw": "Cách thức để xây dựng các quy chế, quy định và tiêu chuẩn trong quản lý sinh viên tại ĐHQG-HCM là gì?",
+    "answer": "xây dựng dựa trên tình huống chung, chiến lược, quy hoạch, kế hoạch; xây dựng các văn bản hành chính quy chế, quy định, tiêu chuẩn, định mức, hướng dẫn;",
+    "type": "procedural",
+    "relevant_ids": [
+      "166d4f64ad609bb7"
+    ],
+    "sources": [
+      {
+        "source": "20.-2019-Quy-che-CTSV-DHQG-HCM.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "question": "Mình cần làm gì để nhận được khen thưởng khi hoàn thành tốt nhiệm vụ trong năm học?",
+    "question_raw": "Thủ tục để được khen thưởng nếu hoàn thành xuất sắc nhiệm vụ trong năm học là gì?",
+    "answer": "CVHT hoàn thành xuất sắc nhiệm vụ trong cả năm học được xem xét đề nghị khen thưởng theo quy định của Trường.",
+    "type": "procedural",
+    "relevant_ids": [
+      "ae9de533749048ec"
+    ],
+    "sources": [
+      {
+        "source": "18.-QD-ban-hanh-Quy-dinh-Co-van-hoc-tap.signed.signed.signed.signed.signed.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "question": "Trường có những hoạt động nào để khuyến khích bọn mình tham gia nghiên cứu khoa học và nâng cao đời sống sinh viên không?",
+    "question_raw": "Các hoạt động nào được tổ chức để khuyến khích sinh viên tham gia nghiên cứu khoa học và cải thiện đời sống sinh viên tại Đại học Quốc tế?",
+    "answer": "Theo Quy chế, các hoạt động khuyến khích sinh viên tham gia nghiên cứu khoa học bao gồm việc tổ chức các phong trào thi đua, khen thưởng cho sinh viên đạt thành tích cao và các cuộc thi Olympic các môn học. Bên cạnh đó, còn có sự chỉ đạo trong việc giao lưu và trao đổi giữa sinh viên với các tổ chức giáo dục nhằm nâng cao ý thức chính trị - tư tưởng, giáo dục pháp luật và văn hóa, lối sống cho sinh viên.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "507fad6f6642175a",
+      "f7f1e831a00d27bc"
+    ],
+    "sources": [
+      {
+        "source": "20.-2019-Quy-che-CTSV-DHQG-HCM.pdf",
+        "page": 12
+      },
+      {
+        "source": "20.-2019-Quy-che-CTSV-DHQG-HCM.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "question": "Ai là người thuộc nhóm 2 theo những quy định trong tài liệu?",
+    "question_raw": "Ai được xem là đối tượng 2 theo quy định trong tài liệu?",
+    "answer": "Sinh viên khuyết tật (sau đây gọi tắt là SVKT)",
+    "type": "factoid",
+    "relevant_ids": [
+      "5c4ea99963ff8736"
+    ],
+    "sources": [
+      {
+        "source": "9.-QD688-MGHP-2024.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "question": "Mình phải làm gì để xin gia hạn thời gian nộp học phí nếu gặp khó khăn về tiền bạc?",
+    "question_raw": "Mình cần làm gì để được gia hạn nộp học phí nếu gặp khó khăn tài chính?",
+    "answer": "Gia hạn nộp học phí nếu SV có hoàn cảnh khó khăn không thể đóng học phí đúng thời hạn theo quy định.",
+    "type": "procedural",
+    "relevant_ids": [
+      "e23399a80885c95b"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "question": "Nếu sinh viên tự giác trong việc học thì có thể duy trì được trật tự trong trường không?",
+    "question_raw": "Nếu sinh viên chủ động trong học tập thì có thể giữ vững kỷ cương học đường không?",
+    "answer": "Phát huy vai trò chủ động đồng thời đề cao trách nhiệm của sinh viên, tạo điều kiện và động lực để sinh viên nỗ lực học tập; giữ vững kỷ cương học đường, nâng cao chất lượng và hiệu quả đào tạo.",
+    "type": "conditional",
+    "relevant_ids": [
+      "c4252fc97a559c42"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "question": "Phòng Công tác Sinh viên bắt đầu áp dụng quy định này từ thời điểm nào?",
+    "question_raw": "Quy chế tổ chức và hoạt động của Phòng Công tác Sinh viên có hiệu lực từ khi nào?",
+    "answer": "Quyết định này có hiệu lực kể từ ngày ký.",
+    "type": "factoid",
+    "relevant_ids": [
+      "1e696f7c3731ed3a"
+    ],
+    "sources": [
+      {
+        "source": "12.Quy-che-to-chuc-hoat-dong-cua-P.CTSV-theo-QD-515-ngay-8.9.2022.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "question": "Mình muốn hỏi là biên bản được hoàn thành vào lúc nào?",
+    "question_raw": "Biên bản được lập xong vào lúc mấy giờ?",
+    "answer": "...............giờ............phút cùng ngày.",
+    "type": "factoid",
+    "relevant_ids": [
+      "e87ccd2141729400"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 33
+      }
+    ]
+  },
+  {
+    "question": "Khi nào thì người coi thi phải ghi biên bản?",
+    "question_raw": "Cán bộ coi thi cần lập biên bản vào lúc nào?",
+    "answer": "Biên bản được lập xong vào lúc ............giờ............phút cùng ngày.",
+    "type": "procedural",
+    "relevant_ids": [
+      "da9b581de457c714"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "question": "Sinh viên khuyết tật cần làm gì để được xem xét và nhận bằng tốt nghiệp?",
+    "question_raw": "Cách để được xét và cấp bằng tốt nghiệp cho sinh viên khuyết tật là gì?",
+    "answer": "Hiệu trưởng căn cứ vào kết quả học tập, hoạt động giáo dục của người khuyết tật đáp ứng được các yêu cầu chuẩn đầu ra của chương trình đào tạo để xét và cấp bằng tốt nghiệp.",
+    "type": "procedural",
+    "relevant_ids": [
+      "8acbc50896d80404"
+    ],
+    "sources": [
+      {
+        "source": "13.-Quy-dinh-chinh-sach-ho-tro-nguoi-hoc-khuyet-tat.-Signed-4.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "question": "Thời gian để hoàn tất việc chuyển trường là bao lâu?",
+    "question_raw": "Thời hạn giải quyết thủ tục chuyển trường là bao lâu?",
+    "answer": "Thời hạn giải quyết thủ tục chuyển trường không quá 15 ngày kể từ ngày nhận đơn.",
+    "type": "factoid",
+    "relevant_ids": [
+      "56a8cb200784d9bf"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "question": "Nếu tôi là sinh viên dân tộc thiểu số và gia đình tôi thuộc diện nghèo khó, tôi cần phải làm gì để nhận được sự hỗ trợ về học phí và bảo hiểm y tế khi học tại ĐHQT?",
+    "question_raw": "Nếu tôi là sinh viên dân tộc thiểu số thuộc hộ nghèo và đang học tại ĐHQT, tôi cần làm gì để đảm bảo quyền lợi về hỗ trợ chi phí học tập và bảo hiểm y tế của mình?",
+    "answer": "Để được hỗ trợ chi phí học tập, bạn cần xác nhận rằng mình là sinh viên dân tộc thiểu số thuộc hộ nghèo hoặc hộ cận nghèo theo quy định hiện hành. Đồng thời, bạn cũng cần lập hồ sơ đề nghị cấp thẻ bảo hiểm y tế và đảm bảo đóng bảo hiểm y tế đầy đủ, đúng thời hạn để nhận được quyền lợi bảo hiểm y tế.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "fc2d5acba79759bc",
+      "d6984328704a7565"
+    ],
+    "sources": [
+      {
+        "source": "9.-QD688-MGHP-2024.pdf",
+        "page": 5
+      },
+      {
+        "source": "26.Luat-BHYT-2008.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "question": "Mình cần làm gì để thông báo kết quả phúc tra sau khi đã chấm thi?",
+    "question_raw": "Thủ tục để công bố kết quả phúc tra sau khi chấm thi là gì?",
+    "answer": "Kết quả chấm phúc tra sẽ được công bố trong vòng 1 tuần sau khi hết thời gian nhận đơn phúc tra.",
+    "type": "procedural",
+    "relevant_ids": [
+      "2bed0ff3ec32e52f"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "question": "Nếu thầy cô không thể đến coi thi, họ nên làm thế nào?",
+    "question_raw": "Nếu giảng viên không thể tham gia coi thi, họ cần làm gì?",
+    "answer": "Họ phải báo cáo Lãnh đạo đơn vị phụ trách. Lãnh đạo đơn vị phụ trách chủ động bố trí người thay thế.",
+    "type": "procedural",
+    "relevant_ids": [
+      "24f9826169cb2f2b"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "question": "Nếu em gặp khó khăn về tài chính thì có thể xin gia hạn thời gian nộp học phí không?",
+    "question_raw": "Nếu sinh viên có hoàn cảnh khó khăn thì có được gia hạn nộp học phí không?",
+    "answer": "Gia hạn nộp học phí nếu SV có hoàn cảnh khó khăn không thể đóng học phí đúng thời hạn theo quy định.",
+    "type": "conditional",
+    "relevant_ids": [
+      "e23399a80885c95b"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "question": "Sinh viên ở khu vực nào thì cần tuân theo những quy định của ĐHQG-HCM?",
+    "question_raw": "Sinh viên nội trú trong khu vực nào phải thực hiện các quy định của ĐHQG-HCM?",
+    "answer": "Sinh viên nội trú trong Khu ít thi ĐHQG-HCM phải thực hiện các quy định.",
+    "type": "factoid",
+    "relevant_ids": [
+      "f69b2db2cdbfbc49"
+    ],
+    "sources": [
+      {
+        "source": "20.-2019-Quy-che-CTSV-DHQG-HCM.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "question": "Cách nào để trường Đại học Quốc tế đánh giá kết quả học tập của sinh viên và các loại kết quả được chia ra như thế nào?",
+    "question_raw": "Quy trình đánh giá kết quả học tập của sinh viên tại Đại học Quốc tế được thực hiện như thế nào và các loại kết quả được phân loại ra sao?",
+    "answer": "Quy trình đánh giá kết quả học tập của sinh viên tại Đại học Quốc tế bao gồm việc công khai kết quả đánh giá đến sinh viên, đồng thời Hội đồng cấp khoa sẽ xem xét và thống nhất để bảo đảm tính chính xác của kết quả. Sau khi đánh giá, kết quả sẽ được phân loại thành các loại: xuất sắc (90-100 điểm), tốt (80-89 điểm), khá (65-79 điểm), trung bình (50-64 điểm) và yếu (dưới 50 điểm).",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "b5a2899c8d758030",
+      "dbeb982ecdfca280"
+    ],
+    "sources": [
+      {
+        "source": "22.-2019-Quy-che-DGKQRL-DHQG-HCM.pdf",
+        "page": 5
+      },
+      {
+        "source": "22.-2019-Quy-che-DGKQRL-DHQG-HCM.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "question": "Ai sẽ là người quyết định cách xử lý sinh viên nếu họ vi phạm quy định?",
+    "question_raw": "Ai sẽ quyết định hình thức xử lý kỷ luật đối với sinh viên vi phạm?",
+    "answer": "Hình thức xử lý kỷ luật sẽ do Hiệu trưởng quyết định căn cứ trên ý kiến tư vấn của Hội đồng kỷ luật Nhà trường.",
+    "type": "factoid",
+    "relevant_ids": [
+      "35983e912ed02bbe"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "question": "Nếu sinh viên tham gia chương trình 2+2 thì họ có thể nhận học bổng tối đa trong bao nhiêu học kỳ?",
+    "question_raw": "Nếu sinh viên học chương trình liên kết 2+2 thì họ có được xét học bổng tối đa bao nhiêu học kỳ không?",
+    "answer": "Sinh viên được xét học bổng tối đa 04 học kỳ chính và 01 học kỳ hè theo đúng tiến độ chương trình đào tạo chuẩn của khóa trúng tuyển.",
+    "type": "conditional",
+    "relevant_ids": [
+      "d5a0447b49dc7a72"
+    ],
+    "sources": [
+      {
+        "source": "16.-Quy-dinh-xet-cap-hoc-bong-tai-Truong-DHQT-Signed-4.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "question": "Nếu tôi thể hiện tình cảm một cách quá đà trong trường và sau đó đăng những thứ không phù hợp lên mạng xã hội, tôi sẽ bị xử lý ra sao?",
+    "question_raw": "Nếu tôi có hành động cử chỉ tình cảm vượt quá giới hạn trong khuôn viên nhà trường và sau đó đăng tải nội dung có tính chất đồi trụy trên mạng xã hội, tôi sẽ bị xử lý như thế nào theo quy chế sinh viên?",
+    "answer": "Nếu bạn có hành động cử chỉ tình cảm vượt quá giới hạn trong khuôn viên nhà trường, bạn có thể bị khiển trách lần 2, cảnh cáo lần 3, hoặc bị đình chỉ học tập có thời hạn lần 4. Đối với việc đăng tải nội dung có tính chất đồi trụy trên mạng xã hội, hành vi này sẽ bị coi là vi phạm nghiêm trọng và có thể bị giao cho cơ quan chức năng xử lý theo quy định của pháp luật. Điều này có thể ảnh hưởng đến uy tín của bạn và nhà trường.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "793de80ec81d9ec6",
+      "3f220c27cf4f84ef"
+    ],
+    "sources": [
+      {
+        "source": "3.-Phu-luc-1-30122022-Signed-2.pdf",
+        "page": 7
+      },
+      {
+        "source": "3.-Phu-luc-1-30122022-Signed-2.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "question": "Em muốn biết để tham gia các hoạt động học tập và rèn luyện ở ĐHQG-HCM, sinh viên cần có những điều kiện gì, và ai chịu trách nhiệm quản lý những hoạt động đó?",
+    "question_raw": "Theo quy chế sinh viên ĐHQG-HCM, sinh viên cần đáp ứng những yêu cầu gì để tham gia vào các hoạt động học tập và rèn luyện, và ai là cơ quan có thẩm quyền quản lý những hoạt động này?",
+    "answer": "Theo quy chế sinh viên ĐHQG-HCM, sinh viên cần đảm bảo các tiêu chí như tạo điều kiện cho việc học tập và rèn luyện, cũng như thực hiện liên thông và liên kết trong toàn ĐHQG-HCM. Cơ quan có thẩm quyền quản lý những hoạt động này là Văn phòng Chính phủ, theo thông tin từ Cổng Thông tin điện tử Chính phủ.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "c71972ce24a9ab07",
+      "e017baa2c079dd68"
+    ],
+    "sources": [
+      {
+        "source": "22.-2019-Quy-che-DGKQRL-DHQG-HCM.pdf",
+        "page": 2
+      },
+      {
+        "source": "33.Luat-Thanh-nien-2020.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "question": "Khi nào thì quyết định này bắt đầu có hiệu lực?",
+    "question_raw": "Quyết định này có hiệu lực thi hành từ khi nào?",
+    "answer": "Quyết định này có hiệu lực thi hành kể từ ngày ký và được áp dụng từ học kỳ 1, năm học 2024 – 2025 cho sinh viên từ khóa 2024 trở về sau.",
+    "type": "factoid",
+    "relevant_ids": [
+      "fac219ee6d1cc5b4"
+    ],
+    "sources": [
+      {
+        "source": "14.-Quy-dinh-doi-voi-Ban-can-su-lop-nam-2025-final-Signed-4.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question": "Thông tin nào liên quan đến việc miễn nhiệm Ban cán sự lớp?",
+    "question_raw": "Kết quả miễn nhiệm Ban cán sự lớp có những thông tin gì?",
+    "answer": "Mã số sinh viên và họ tên của sinh viên được miễn nhiệm chức vụ.",
+    "type": "factoid",
+    "relevant_ids": [
+      "5e381b4ee168101c"
+    ],
+    "sources": [
+      {
+        "source": "14.-Quy-dinh-doi-voi-Ban-can-su-lop-nam-2025-final-Signed-4.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "question": "Cách mà trường quyết định xử lý kỷ luật cho sinh viên ra sao?",
+    "question_raw": "Hình thức xử lý kỷ luật được quyết định như thế nào?",
+    "answer": "Hình thức xử lý kỷ luật sẽ do Hiệu trưởng quyết định căn cứ trên ý kiến tư vấn của Hội đồng kỷ luật Nhà trường.",
+    "type": "procedural",
+    "relevant_ids": [
+      "35983e912ed02bbe"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "question": "Kết quả rèn luyện sẽ được dùng để đánh giá điều gì trong quá trình học của sinh viên?",
+    "question_raw": "Kết quả rèn luyện được sử dụng để xét những gì trong quá trình học tập của sinh viên?",
+    "answer": "Kết quả rèn luyện căn cứ để xét tốt nghiệp, xét cấp học bổng, xét khen thưởng, xét thành tích danh hiệu trong sinh viên kỷ luật, xét tham gia hoạt động giao lưu và trao đổi sinh viên quốc tế, xét thôi học, ngừng học, xét lưu trú nội trú, xét hồ sơ vay vốn học tập, xét đối tượng của Đảng và xét các ưu tiên khác theo quy định của Trường, của các đối tác đại học, tổ chức, cá nhân.",
+    "type": "factoid",
+    "relevant_ids": [
+      "2d5f58a70608e014"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "question": "Ai là người phụ trách ghi biên bản trong buổi họp lớp?",
+    "question_raw": "Ai là thư ký trong hội nghị cấp lớp?",
+    "answer": "Thư ký: Ban cán sự lớp sinh viên (lớp trưởng hoặc lớp phó).",
+    "type": "factoid",
+    "relevant_ids": [
+      "bf6d8f9366c22f17"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "question": "Điểm cao nhất để tham gia hiến máu tình nguyện là bao nhiêu?",
+    "question_raw": "Mức điểm tối đa cho việc tham gia hiến máu tình nguyện là bao nhiêu?",
+    "answer": "+10",
+    "type": "factoid",
+    "relevant_ids": [
+      "a2afe9ba528f4ba2"
+    ],
+    "sources": [
+      {
+        "source": "4.-Phu-luc-II-Tieu-chi-va-Khung-DRL-Signed-3.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question": "Để trở thành sinh viên chính thức tại ĐHQG-HCM, tôi cần nộp những giấy tờ nào và có phải xác minh thông tin từ cơ quan nhà nước không?",
+    "question_raw": "Để được công nhận là sinh viên chính quy tại ĐHQG-HCM, tôi cần cung cấp những loại giấy tờ gì và có cần phải kiểm tra thông tin từ cơ quan chính phủ không?",
+    "answer": "Để được công nhận là sinh viên chính quy tại ĐHQG-HCM, bạn cần chuẩn bị mẫu đơn MGF{P từ nhà trường, bản photo công chứng giấy chứng tử của cha, giấy khai sinh của sinh viên, và xác nhận khó khăn về kinh tế từ chính quyền địa phương. Đồng thời, thông tin và quy định liên quan cũng cần được xác nhận từ cơ quan chính phủ, như được nêu trong tài liệu từ Văn phòng Chính phủ.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "8a13d50bcccabac2",
+      "0cee65c91ab567e6"
+    ],
+    "sources": [
+      {
+        "source": "7.-TB.486-MGHP-04112014-thong-bao-P.CTSV_.pdf",
+        "page": 2
+      },
+      {
+        "source": "28.Luat-SDBS-cua-Luat-BHYT_2014.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "question": "Mình nên sắp xếp buổi gặp giữa thầy cô và sinh viên như thế nào nhỉ?",
+    "question_raw": "Làm thế nào để tổ chức họp giữa cố vấn học tập và sinh viên?",
+    "answer": "Định kỳ tổ chức họp CVHT với SV ít nhất 1 lần/học kỳ để nắm bắt tình hình SV trong khoa, bộ môn.",
+    "type": "procedural",
+    "relevant_ids": [
+      "5505ea542cdee734"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "question": "Quyết định thay đổi Quy chế Công tác Sinh viên bắt đầu có hiệu lực từ khi nào, và ai sẽ là người thực hiện các nội dung trong quyết định này?",
+    "question_raw": "Khi nào Quyết định sửa đổi Quy chế Công tác Sinh viên có hiệu lực và ai là những người chịu trách nhiệm thi hành quyết định này?",
+    "answer": "Quyết định sửa đổi Quy chế Công tác Sinh viên có hiệu lực kể từ ngày ký và bắt đầu áp dụng từ học kỳ I năm học 2024-2025. Những người chịu trách nhiệm thi hành quyết định này bao gồm Trưởng phòng các Phòng, Trưởng khoa các Khoa, Trưởng Bộ môn các Bộ môn thuộc Trường, Bí thư Đoàn Thanh niên, và Chủ tịch Hội Sinh viên Trường.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "1871d8ab74c0f855",
+      "0eded34390055434"
+    ],
+    "sources": [
+      {
+        "source": "2.-Quyet-dinh-dieu-chinh-Quy-che-CTSV-09_1_25-Signed-4.pdf",
+        "page": 2
+      },
+      {
+        "source": "2.-Quyet-dinh-dieu-chinh-Quy-che-CTSV-09_1_25-Signed-4.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question": "Trong lực lượng Công an nhân dân, ai là những người đang làm việc?",
+    "question_raw": "Ai là những người đang công tác trong lực lượng Công an nhân dân?",
+    "answer": "Sĩ quan, hạ sĩ quan nghiệp vụ và sĩ quan, hạ sĩ quan chuyên môn, kỹ thuật đang công tác trong lực lượng Công an nhân dân.",
+    "type": "factoid",
+    "relevant_ids": [
+      "be87b7e2701b226e"
+    ],
+    "sources": [
+      {
+        "source": "26.Luat-BHYT-2008.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "question": "Ai là sinh viên có khả năng được giảm hoặc miễn học phí, và họ cần phải nộp những giấy tờ gì để được xem xét hỗ trợ chi phí học tập tại Đại học Quốc tế?",
+    "question_raw": "Sinh viên nào có thể được miễn, giảm học phí và cần phải cung cấp hồ sơ gì để được xem xét hỗ trợ chi phí học tập tại Đại học Quốc tế?",
+    "answer": "Tất cả sinh viên đại học chính quy học văn bằng thứ nhất tại trường Đại học Quốc tế đều có thể được xem xét miễn, giảm học phí và hỗ trợ chi phí học tập trong thời gian thiết kế chương trình đào tạo. Để được xem xét, các đối tượng sinh viên cụ thể như SVKT, MC2, TSHN và TSIN cần cung cấp các hồ sơ tương ứng như giấy chứng nhận của Hội đồng thẩm định y khoa, bản sao giấy khai sinh, giấy xác nhận thông tin cư trú và các tài liệu liên quan khác.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "04255385dc6f6105",
+      "77eda1ba700da9e7"
+    ],
+    "sources": [
+      {
+        "source": "9.-QD688-MGHP-2024.pdf",
+        "page": 13
+      },
+      {
+        "source": "9.-QD688-MGHP-2024.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "question": "Nếu sinh viên bị phát hiện sử dụng thẻ của người khác thì sẽ bị xử lý như thế nào?",
+    "question_raw": "Thủ tục xử lý khi sinh viên giả mạo thẻ của người khác là gì?",
+    "answer": "Nếu nghiêm trọng, giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+    "type": "procedural",
+    "relevant_ids": [
+      "00482df84847edf3"
+    ],
+    "sources": [
+      {
+        "source": "3.-Phu-luc-1-30122022-Signed-2.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "question": "Khi nào thì biên bản được hoàn thành?",
+    "question_raw": "Biên bản được lập xong vào lúc nào?",
+    "answer": "Biên bản được lập xong vào lúc ............giờ............phút cùng ngày.",
+    "type": "procedural",
+    "relevant_ids": [
+      "e87ccd2141729400"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 33
+      }
+    ]
+  },
+  {
+    "question": "Ngày 26 tháng 12 năm 2022, trường Đại học Quốc tế đã ban hành quyết định nào liên quan đến quy định về công tác sinh viên?",
+    "question_raw": "Quyết định số nào được ban hành vào ngày 26 tháng 12 năm 2022 về Quy chế công tác Sinh viên tại trường Đại học Quốc tế?",
+    "answer": "Quyết định số 967/QĐ-ĐHQT",
+    "type": "factoid",
+    "relevant_ids": [
+      "f5c119b0e56fd04a"
+    ],
+    "sources": [
+      {
+        "source": "9.-QD688-MGHP-2024.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question": "Các Khoa/Bộ môn có thể giúp đỡ sinh viên khuyết tật như thế nào?",
+    "question_raw": "Cách thức để các Khoa/Bộ môn hỗ trợ người học khuyết tật là gì?",
+    "answer": "Các Khoa/Bộ môn phối hợp với Phòng Công tác Sinh viên, các đơn vị quản lý đào tạo trong việc theo dõi, nắm bắt tình hình học tập của người khuyết tật để kịp thời hỗ trợ.",
+    "type": "procedural",
+    "relevant_ids": [
+      "49067232fef6c975"
+    ],
+    "sources": [
+      {
+        "source": "13.-Quy-dinh-chinh-sach-ho-tro-nguoi-hoc-khuyet-tat.-Signed-4.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "question": "Khi nào thì chúng mình có thể biết được kết quả chấm phúc tra?",
+    "question_raw": "Khi nào kết quả chấm phúc tra sẽ được công bố?",
+    "answer": "Kết quả chấm phúc tra sẽ được công bố trong vòng 1 tuần sau khi hết thời gian nhận đơn phúc tra.",
+    "type": "factoid",
+    "relevant_ids": [
+      "2bed0ff3ec32e52f"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "question": "Ai là người được miễn hoặc giảm học phí theo quy định mới nhất?",
+    "question_raw": "Đối tượng nào được miễn, giảm học phí theo quy định mới nhất?",
+    "answer": "Điều 1. Đối tượng miễn, giảm học phí",
+    "type": "factoid",
+    "relevant_ids": [
+      "f7231cc41c300a85"
+    ],
+    "sources": [
+      {
+        "source": "9.-QD688-MGHP-2024.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "question": "Điểm số tối đa cho bài đánh giá là bao nhiêu vậy?",
+    "question_raw": "Khung điểm định giá là bao nhiêu?",
+    "answer": "Khung điểm định giá giri tt 0 <t6n 30 diiim.",
+    "type": "factoid",
+    "relevant_ids": [
+      "5e572789bcd2e760"
+    ],
+    "sources": [
+      {
+        "source": "22.-2019-Quy-che-DGKQRL-DHQG-HCM.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "question": "Tham gia các hoạt động của CSDT có giúp tôi cải thiện việc thực hiện các công việc liên quan đến sinh viên không?",
+    "question_raw": "Nếu tôi tham gia vào các hoạt động của CSDT thì có thể nâng cao hiệu quả trong việc thực hiện CTSV không?",
+    "answer": "nâng cao hi€u quA vir t4o nen gid tri gia rdng cria DHQG-HCM.",
+    "type": "conditional",
+    "relevant_ids": [
+      "166d4f64ad609bb7"
+    ],
+    "sources": [
+      {
+        "source": "20.-2019-Quy-che-CTSV-DHQG-HCM.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "question": "Những hành động nào không được phép liên quan đến bảo hiểm y tế?",
+    "question_raw": "Các hành vi nào bị nghiêm cấm liên quan đến bảo hiểm y tế?",
+    "answer": "1. Không đóng hoặc đóng bảo hiểm y tế không đầy đủ theo quy định của Luật này. 2. Gian lận, giả mạo hồ sơ, thẻ bảo hiểm y tế. 3. Sử dụng tiền đóng bảo hiểm y tế, quỹ bảo hiểm y tế sai mục đích. 4. Cản trở, gây khó khăn hoặc làm thiệt hại đến quyền, lợi ích hợp pháp của người tham gia bảo hiểm y tế và của các bên liên quan đến bảo hiểm y tế. 5. Cố ý báo cáo sai sự thật, cung cấp sai lệch thông tin, số liệu về bảo hiểm y tế.",
+    "type": "factoid",
+    "relevant_ids": [
+      "a5618314c840ab1c"
+    ],
+    "sources": [
+      {
+        "source": "26.Luat-BHYT-2008.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "question": "Mình cần làm gì để xin hoãn thi cuối kỳ nếu mình bị ốm hoặc gặp tai nạn?",
+    "question_raw": "Cách để sinh viên hoãn thi cuối kỳ do ốm hoặc tai nạn là gì?",
+    "answer": "SV không thể dự thi cuối kỳ một học phần (đã học và đã đóng học phí) do bị ốm, tai nạn hoặc vì lý do chính đáng được phép hoãn thi và được dự thi cuối kỳ học phần đó trong thời hạn 01 năm tiếp theo để hoàn thiện điểm.",
+    "type": "procedural",
+    "relevant_ids": [
+      "7513f9ac7acb013a"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "question": "Mấy bạn nào làm việc chung với Phòng Công tác Sinh viên để giúp đỡ sinh viên khuyết tật trong việc theo dõi việc học của họ?",
+    "question_raw": "Ai là những đơn vị phối hợp với Phòng Công tác Sinh viên để hỗ trợ người khuyết tật trong việc theo dõi tình hình học tập?",
+    "answer": "Các Khoa/Bộ môn, cố vấn học tập phối hợp với Phòng Công tác Sinh viên.",
+    "type": "factoid",
+    "relevant_ids": [
+      "49067232fef6c975"
+    ],
+    "sources": [
+      {
+        "source": "13.-Quy-dinh-chinh-sach-ho-tro-nguoi-hoc-khuyet-tat.-Signed-4.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "question": "Nếu thầy cô không ký vào biên bản, thì người lập biên bản sẽ xử lý như thế nào?",
+    "question_raw": "Nếu giảng viên không ký vào biên bản thì cán bộ lập biên bản sẽ làm gì?",
+    "answer": "Cán bộ lập biên bản ghi rõ lí do và mời người làm chứng ký vào biên bản.",
+    "type": "conditional",
+    "relevant_ids": [
+      "28e515b8837955ae"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "question": "Nếu giảng viên không ký vào biên bản vi phạm, thì người lập biên bản cần phải làm gì?",
+    "question_raw": "Cán bộ lập biên bản cần làm gì nếu giảng viên không ký vào biên bản vi phạm?",
+    "answer": "Cán bộ lập biên bản ghi rõ lí do và mời người làm chứng ký vào biên bản.",
+    "type": "procedural",
+    "relevant_ids": [
+      "28e515b8837955ae"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "question": "Mình có quyền gì liên quan đến thông tin về quá trình học tập và rèn luyện của mình?",
+    "question_raw": "Sinh viên có quyền gì liên quan đến việc thông tin về quá trình học tập và rèn luyện của mình?",
+    "answer": "Được quyền thông tin tới gia đình SV về quá trình học tập và rèn luyện của SV theo chỉ đạo của Nhà trường.",
+    "type": "factoid",
+    "relevant_ids": [
+      "87e96c69bf30d10a"
+    ],
+    "sources": [
+      {
+        "source": "18.-QD-ban-hanh-Quy-dinh-Co-van-hoc-tap.signed.signed.signed.signed.signed.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "question": "Người lập biên bản và giảng viên vi phạm có cần phải ký vào biên bản hay không?",
+    "question_raw": "Cán bộ lập biên bản và giảng viên vi phạm có phải ký xác nhận biên bản không?",
+    "answer": "Cán bộ lập biên bản và giảng viên vi phạm ký xác nhận biên bản.",
+    "type": "factoid",
+    "relevant_ids": [
+      "28e515b8837955ae"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "question": "BLL CSV làm thế nào để cập nhật thông tin về CSV?",
+    "question_raw": "Cách để BLL CSV thực hiện việc cập nhật thông tin về CSV là gì?",
+    "answer": "Thường trực giữ liên lạc và tạo mối quan hệ với CSV, thường xuyên cập nhật các thông tin về CSV theo từng năm học để tạo dữ liệu giới thiệu cho các tổ chức cá nhân có nhu cầu sử dụng lao động và tổ chức các chương trình hoạt động cho CSV.",
+    "type": "procedural",
+    "relevant_ids": [
+      "3c23aae4076dde05"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "question": "Làm thế nào để mình có thể chuyển sang ngành học khác?",
+    "question_raw": "Thủ tục để chuyển ngành diễn ra như thế nào?",
+    "answer": "Sinh viên nộp đơn xét chuyển ngành từ tuần thứ 5 đến tuần thứ 8 trong học kỳ chính hoặc từ tuần 1 đến tuần 2 của học kỳ hè. Thời hạn giải quyết thủ tục chuyển ngành, chuyển chương trình đào tạo không quá 15 ngày kể từ ngày nhận đơn.",
+    "type": "procedural",
+    "relevant_ids": [
+      "8694059f4707cb8d"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "question": "Khoa/Bộ môn có những hoạt động chung nào vậy?",
+    "question_raw": "Các hoạt động phối hợp của Khoa/Bộ môn bao gồm những gì?",
+    "answer": "Phối hợp trong công tác quản lý SV, thi đua, khen thưởng, kỷ luật; Đánh giá kết quả rèn luyện, xét chọn học bổng doanh nghiệp, xét tốt nghiệp SV; Cấp phát lễ phục tốt nghiệp; Cung cấp và hỗ trợ tìm kiếm cơ hội việc làm, nơi thực tập cho SV.",
+    "type": "factoid",
+    "relevant_ids": [
+      "4edf4fc9ce75545e"
+    ],
+    "sources": [
+      {
+        "source": "12.Quy-che-to-chuc-hoat-dong-cua-P.CTSV-theo-QD-515-ngay-8.9.2022.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "question": "ĐHQG-HCM là tên viết tắt của tổ chức nào vậy?",
+    "question_raw": "ĐHQG-HCM là viết tắt của tổ chức nào?",
+    "answer": "ĐHQG-HCM là viết tắt của Đại học Quốc gia Thành phố Hồ Chí Minh.",
+    "type": "factoid",
+    "relevant_ids": [
+      "0408d7e20fece050"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "question": "Nếu tôi học ở trường Đại học Quốc tế, tôi có thể được giảm hoặc miễn học phí không?",
+    "question_raw": "Nếu tôi là sinh viên đang học tập tại trường Đại học Quốc tế, tôi có được miễn, giảm học phí không?",
+    "answer": "Quy định chế độ chính sách miễn, giảm học phí dành cho sinh viên đang học tập tại trường Đại học Quốc tế.",
+    "type": "conditional",
+    "relevant_ids": [
+      "f5c119b0e56fd04a"
+    ],
+    "sources": [
+      {
+        "source": "9.-QD688-MGHP-2024.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question": "Các bước để được xét khen thưởng cho sinh viên là gì?",
+    "question_raw": "Thủ tục xét khen thưởng cho sinh viên bao gồm những bước nào?",
+    "answer": "a) Căn cứ vào thành tích đạt được trong học tập và rèn luyện của SV, các lớp SV tiến hành lập danh sách kèm theo bản thành tích cá nhân và tập thể lớp, có xác nhận của CVHT, đề nghị lên khoa xem xét; b) Khoa hoặc đơn vị phụ trách công tác sinh viên tổ chức họp, xét và đề nghị Hội đồng khen thưởng và kỷ luật sinh viên cấp trường; c) Phòng CTSV tổng hợp hồ sơ khen thưởng để trình Hội đồng thi đua, khen thưởng và kỷ luật SV Trường tổ chức họp xét.",
+    "type": "factoid",
+    "relevant_ids": [
+      "c170d3282107ba91"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "question": "Làm thế nào để sinh viên có thể phản ánh hoặc khiếu nại về vấn đề học tập và sinh hoạt?",
+    "question_raw": "Thủ tục để sinh viên khiếu nại về học tập và sinh hoạt như thế nào?",
+    "answer": "Tiếp nhận, xem xét, có ý kiến tư vấn và chuyển đến các đơn vị liên quan giải quyết các khiếu nại, phản hồi của SV về học tập, sinh hoạt và hoạt động đào tạo của Khoa, Bộ môn.",
+    "type": "procedural",
+    "relevant_ids": [
+      "4edf4fc9ce75545e"
+    ],
+    "sources": [
+      {
+        "source": "12.Quy-che-to-chuc-hoat-dong-cua-P.CTSV-theo-QD-515-ngay-8.9.2022.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "question": "Ai là thành viên của hội đồng khen thưởng và kỷ luật sinh viên ở trường?",
+    "question_raw": "Hội đồng khen thưởng và kỷ luật sinh viên cấp Trường gồm những ai?",
+    "answer": "Ủy viên thường trực: Trưởng phòng Phòng Công tác Sinh viên; Các uỷ viên: Đại diện các khoa, phòng, ban có liên quan; Đoàn Thanh niên Cộng sản Hồ Chí Minh, Hội sinh viên Việt Nam Trường Đại học Quốc tế.",
+    "type": "factoid",
+    "relevant_ids": [
+      "0eded34390055434"
+    ],
+    "sources": [
+      {
+        "source": "2.-Quyet-dinh-dieu-chinh-Quy-che-CTSV-09_1_25-Signed-4.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question": "Lớp họp sẽ hoạt động ra sao?",
+    "question_raw": "Hội nghị cấp lớp có nguyên tắc làm việc như thế nào?",
+    "answer": "Hội nghị làm việc theo nguyên tắc tập trung dân chủ và biểu quyết bằng cách giơ tay.",
+    "type": "procedural",
+    "relevant_ids": [
+      "bf6d8f9366c22f17"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "question": "Nếu sinh viên có vấn đề liên quan đến học tập, họ có thể được chuyển đến bộ phận khác để xử lý không?",
+    "question_raw": "Nếu sinh viên có khiếu nại về học tập, thì họ có được chuyển đến các đơn vị liên quan để giải quyết không?",
+    "answer": "Tiếp nhận trực tiếp, xem xét, có ý kiến tư vấn và chuyển đến các đơn vị liên quan giải quyết các khiếu nại, phản hồi của SV về học tập, sinh hoạt và hoạt động đào tạo của Trường.",
+    "type": "conditional",
+    "relevant_ids": [
+      "5505ea542cdee734"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "question": "Hội đồng sinh viên làm những công việc gì?",
+    "question_raw": "Hội đồng sinh viên có nhiệm vụ gì?",
+    "answer": "Nhiệm vụ của Hội đồng sinh viên là tham mưu, tư vấn cho Hiệu trưởng xem xét, công nhận kết quả rèn luyện của sinh viên và chịu sự chỉ đạo trực tiếp của Hiệu trưởng.",
+    "type": "factoid",
+    "relevant_ids": [
+      "9353e6c1c3919a02"
+    ],
+    "sources": [
+      {
+        "source": "22.-2019-Quy-che-DGKQRL-DHQG-HCM.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "question": "Mình muốn biết cách tính điểm trung bình học kỳ và điểm trung bình tích lũy được không?",
+    "question_raw": "Cách tính ĐTBHK và ĐTBTL như thế nào?",
+    "answer": "ĐTBHK được tính theo kết quả điểm học phần ở lần học thứ nhất trong học kỳ tương ứng. ĐTBTL được tính theo điểm học phần cao nhất trong các lần học.",
+    "type": "procedural",
+    "relevant_ids": [
+      "7ddd507f4fe6fb5e"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "question": "Hội nghị sẽ hoạt động dựa trên những nguyên tắc nào và mọi người sẽ bỏ phiếu ra sao?",
+    "question_raw": "Hội nghị làm việc theo nguyên tắc gì và cách biểu quyết như thế nào?",
+    "answer": "Hội nghị làm việc theo nguyên tắc tập trung dân chủ và biểu quyết bằng cách giơ tay.",
+    "type": "procedural",
+    "relevant_ids": [
+      "8385a4d91bced76a"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "question": "Điểm của những môn học được miễn và bảo lưu có được đưa vào tính trung bình điểm học kỳ không?",
+    "question_raw": "Điểm các học phần miễn học và bảo lưu có được tính trong ĐTBHK không?",
+    "answer": "Điểm các học phần miễn học, bảo lưu không được tính trong ĐTBHK và ĐTBTL.",
+    "type": "factoid",
+    "relevant_ids": [
+      "7ddd507f4fe6fb5e"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "question": "Thân nhân của một người lính đang phục vụ trong Quân đội có được nhận những quyền lợi gì không?",
+    "question_raw": "Nếu thân nhân của một sĩ quan đang tại ngũ trong Quân đội nhân dân thì có được ưu đãi không?",
+    "answer": "Thân nhân của người có công với cách mạng theo quy định của pháp luật về ưu đãi người có công với cách mạng.",
+    "type": "conditional",
+    "relevant_ids": [
+      "cafa70baa1e4f932"
+    ],
+    "sources": [
+      {
+        "source": "26.Luat-BHYT-2008.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "question": "Giảng viên chủ nhiệm có những quyền lợi gì theo quy định?",
+    "question_raw": "CVHT được hưởng quyền lợi gì theo quy định?",
+    "answer": "CVHT được hưởng phụ cấp và giảm trừ số tiết theo quy định tại Quy chế Chi tiêu nội bộ.",
+    "type": "factoid",
+    "relevant_ids": [
+      "ae9de533749048ec"
+    ],
+    "sources": [
+      {
+        "source": "18.-QD-ban-hanh-Quy-dinh-Co-van-hoc-tap.signed.signed.signed.signed.signed.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "question": "Mình muốn biết làm thế nào để tham gia vào các hoạt động học thuật ở ĐHQG-HCM?",
+    "question_raw": "Cách thức để tham gia vào các hoạt động liên quan đến học thuật tại ĐHQG-HCM là gì?",
+    "answer": "Sinh viên cần tham gia tích cực vào các hoạt động liên quan đến học thuật của trường, khoa, hoặc các đơn vị trực thuộc ĐHQG-HCM.",
+    "type": "procedural",
+    "relevant_ids": [
+      "5e572789bcd2e760"
+    ],
+    "sources": [
+      {
+        "source": "22.-2019-Quy-che-DGKQRL-DHQG-HCM.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "question": "Mình muốn hỏi là lớp học trực tuyến có thể chiếm bao nhiêu phần trăm tổng số tín chỉ trong chương trình học?",
+    "question_raw": "Số tín chỉ tối đa của các lớp học phần được thực hiện bằng phương thức trực tuyến là bao nhiêu phần trăm tổng khối lượng chương trình đào tạo?",
+    "answer": "Số tín chỉ các lớp học phần được thực hiện bằng phương thức trực tuyến không quá 30% tổng khối lượng của chương trình đào tạo.",
+    "type": "factoid",
+    "relevant_ids": [
+      "abdd9481a52f9b50"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "question": "Nếu sinh viên gặp rắc rối trong việc thanh toán học phí đúng thời gian, họ nên làm gì?",
+    "question_raw": "Sinh viên có thể làm gì nếu gặp khó khăn trong việc nộp học phí đúng hạn?",
+    "answer": "Gia hạn nộp học phí nếu SV có hoàn cảnh khó khăn không thể đóng học phí đúng thời hạn theo quy định.",
+    "type": "factoid",
+    "relevant_ids": [
+      "e23399a80885c95b"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "question": "Sinh viên khóa 2024 có cần tuân theo quy định mới này không?",
+    "question_raw": "Nếu một sinh viên thuộc khóa 2024 thì có phải áp dụng quy định mới này không?",
+    "answer": "Quyết định này có hiệu lực thi hành kể từ ngày ký và được áp dụng từ học kỳ 1, năm học 2024 – 2025 cho sinh viên từ khóa 2024 trở về sau.",
+    "type": "conditional",
+    "relevant_ids": [
+      "fac219ee6d1cc5b4"
+    ],
+    "sources": [
+      {
+        "source": "14.-Quy-dinh-doi-voi-Ban-can-su-lop-nam-2025-final-Signed-4.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question": "Mình cần biết cách làm biên bản vi phạm kỷ luật cho giám thị thi như thế nào?",
+    "question_raw": "Thủ tục để lập biên bản vi phạm kỷ luật cho cán bộ coi thi là gì?",
+    "answer": "Giám sát lập biên bản những trường hơp vi phạm. Biên bản có đề nghị hình thức kỷ luật cán bộ coi thi vi phạm.",
+    "type": "procedural",
+    "relevant_ids": [
+      "6da69e1cb5181085"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 34
+      }
+    ]
+  },
+  {
+    "question": "Mình có thể xin hoãn thi cuối kỳ khi nào?",
+    "question_raw": "Sinh viên có thể hoãn thi cuối kỳ trong trường hợp nào?",
+    "answer": "do bị ốm, tai nạn hoặc vì lý do chính đáng",
+    "type": "factoid",
+    "relevant_ids": [
+      "7513f9ac7acb013a"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "question": "Nếu một sinh viên nghĩ rằng hình phạt họ nhận không công bằng và muốn phản ánh, thì họ có phải thực hiện những bước nào trước khi gửi đơn khiếu nại không?",
+    "question_raw": "Nếu một sinh viên cảm thấy bị kỷ luật không công bằng và muốn khiếu nại, thì họ có cần tham gia các hoạt động cụ thể nào đó trước khi nộp đơn khiếu nại không?",
+    "answer": "Sinh viên có quyền nộp đơn khiếu nại về hình thức khen thưởng và kỷ luật không thỏa đáng cho Phòng CTSV. Tuy nhiên, trước đó, họ cũng cần tham gia đầy đủ các hoạt động như Tuần SHCD và các khảo sát lấy ý kiến liên quan đến CTSV, vì đây là nghĩa vụ của sinh viên nhằm góp phần vào việc giữ gìn an ninh trật tự của Trường.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "168831b9d14f7dd8",
+      "4a224b0cd7000cd1"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 35
+      },
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "question": "Có những yêu cầu nào mà sinh viên cần phải tuân thủ nghiêm túc khi được đánh giá?",
+    "question_raw": "Yêu cầu nào cần thực hiện nghiêm túc theo quy định đánh giá sinh viên?",
+    "answer": "Thực hiện nghiêm túc quy trình và các tiêu chí đánh giá theo quy định này, đảm bảo khách quan, công khai, công bằng, chính xác.",
+    "type": "factoid",
+    "relevant_ids": [
+      "42890ade3a18b224"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "question": "Nếu sinh viên tích cực tham gia vào những hoạt động liên quan đến nghiên cứu khoa học, thì có được ghi nhận và đánh giá cao không?",
+    "question_raw": "Nếu sinh viên tham gia tích cực vào các hoạt động liên quan đến đề tài nghiên cứu khoa học, thì họ có được đánh giá cao không?",
+    "answer": "Khung điểm định giá từ 0 đến 30 điểm.",
+    "type": "conditional",
+    "relevant_ids": [
+      "5e572789bcd2e760"
+    ],
+    "sources": [
+      {
+        "source": "22.-2019-Quy-che-DGKQRL-DHQG-HCM.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "question": "Quy định này nhằm mục đích gì?",
+    "question_raw": "Mục đích của quy định này là gì?",
+    "answer": "Quy định này được xây dựng nhằm đảm bảo sự công bằng và hỗ trợ cho người học khuyết tật tại Trường ĐHQT, ĐHQG-HCM.",
+    "type": "factoid",
+    "relevant_ids": [
+      "4b09e099435c28d1"
+    ],
+    "sources": [
+      {
+        "source": "13.-Quy-dinh-chinh-sach-ho-tro-nguoi-hoc-khuyet-tat.-Signed-4.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "question": "Ủy ban nhân dân các cấp cần làm gì để triển khai chính sách bảo hiểm y tế và làm sao để quản lý thông tin và số liệu liên quan đến bảo hiểm y tế một cách hiệu quả?",
+    "question_raw": "Uỷ ban nhân dân các cấp có trách nhiệm gì trong việc tổ chức thực hiện chính sách bảo hiểm y tế và làm thế nào để quản lý thông tin và số liệu về bảo hiểm y tế hiệu quả?",
+    "answer": "Uỷ ban nhân dân các cấp có trách nhiệm chỉ đạo tổ chức triển khai thực hiện chính sách, pháp luật về bảo hiểm y tế, bảo đảm kinh phí đóng bảo hiểm cho các đối tượng được ngân sách nhà nước hỗ trợ và tuyên truyền, phổ biến chính sách về bảo hiểm y tế. Để quản lý thông tin và số liệu về bảo hiểm y tế hiệu quả, cần lưu trữ hồ sơ, ứng dụng công nghệ thông tin và xây dựng hệ cơ sở dữ liệu quốc gia về bảo hiểm y tế, đồng thời tổ chức thực hiện công tác thống kê và báo cáo định kỳ hoặc đột xuất khi có yêu cầu.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "53c4b61d2fd92316",
+      "dd7d95a80098ed57"
+    ],
+    "sources": [
+      {
+        "source": "26.Luat-BHYT-2008.pdf",
+        "page": 18
+      },
+      {
+        "source": "26.Luat-BHYT-2008.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "question": "Nếu một sinh viên được miễn học một môn thì điểm của môn đó có được tính vào trung bình học kỳ không?",
+    "question_raw": "Nếu sinh viên được miễn học một học phần thì điểm của học phần đó có được tính vào ĐTBHK không?",
+    "answer": "Điểm các học phần miễn học, bảo lưu không được tính trong ĐTBHK và ĐTBTL.",
+    "type": "conditional",
+    "relevant_ids": [
+      "7ddd507f4fe6fb5e"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "question": "CVHT có thể theo dõi tình hình lớp và sinh viên ra sao?",
+    "question_raw": "Cách để CVHT theo dõi tình hình của lớp và sinh viên như thế nào?",
+    "answer": "CVHT theo dõi, nắm bắt tình hình của lớp, SV; kịp thời đề xuất biện pháp xử lý đối với những tình huống phát sinh trong quá trình đào tạo.",
+    "type": "procedural",
+    "relevant_ids": [
+      "3e93cbdc14397f1d"
+    ],
+    "sources": [
+      {
+        "source": "18.-QD-ban-hanh-Quy-dinh-Co-van-hoc-tap.signed.signed.signed.signed.signed.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "question": "Giảng viên cần thông báo cho Lãnh đạo đơn vị khi nào nếu không thể tham gia coi thi?",
+    "question_raw": "Khi nào giảng viên phải báo cáo Lãnh đạo đơn vị phụ trách về việc không thể tham gia coi thi?",
+    "answer": "Trường hợp có lý do chính đáng không thể tham gia coi thi.",
+    "type": "factoid",
+    "relevant_ids": [
+      "24f9826169cb2f2b"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "question": "Mình cần làm gì để quá trình đánh giá sinh viên diễn ra suôn sẻ và chính xác?",
+    "question_raw": "Cần thực hiện những yêu cầu nào để đảm bảo quy trình đánh giá sinh viên được thực hiện đúng cách?",
+    "answer": "Thực hiện nghiêm túc quy trình và các tiêu chí đánh giá theo quy định này, đảm bảo khách quan, công khai, công bằng, chính xác; đảm bảo yếu tố bình đẳng, dân chủ, tôn trọng quyền làm chủ của sinh viên được đánh giá; phối hợp đồng bộ, chặt chẽ giữa các khoa, phòng, trung tâm và các đơn vị có liên quan trong Trường tham gia công tác đánh giá kết quả rèn luyện của sinh viên.",
+    "type": "procedural",
+    "relevant_ids": [
+      "42890ade3a18b224"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "question": "Hiệu trưởng dựa vào tiêu chí nào để xem xét và cấp bằng tốt nghiệp cho sinh viên có nhu cầu đặc biệt?",
+    "question_raw": "Hiệu trưởng căn cứ vào đâu để xét và cấp bằng tốt nghiệp cho sinh viên khuyết tật?",
+    "answer": "Hiệu trưởng căn cứ vào kết quả học tập, hoạt động giáo dục của người khuyết tật đáp ứng được các yêu cầu chuẩn đầu ra của chương trình đào tạo để xét và cấp bằng tốt nghiệp.",
+    "type": "factoid",
+    "relevant_ids": [
+      "8acbc50896d80404"
+    ],
+    "sources": [
+      {
+        "source": "13.-Quy-dinh-chinh-sach-ho-tro-nguoi-hoc-khuyet-tat.-Signed-4.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "question": "Nếu tôi có vấn đề về điểm số và muốn phản ánh, thì có khả năng tôi sẽ bị kỷ luật nếu tôi không tuân thủ các quy định về hành xử trong quá trình này không?",
+    "question_raw": "Nếu tôi gặp vấn đề về điểm số và muốn khiếu nại, liệu tôi có thể bị xử lý kỷ luật nếu tôi vi phạm quy tắc ứng xử trong quá trình này không?",
+    "answer": "Có, bạn có quyền khiếu nại và giải quyết khiếu nại liên quan đến kết quả đánh giá của CVHT, nhưng nếu trong quá trình này bạn vi phạm quy tắc ứng xử dành cho người học, bạn có thể bị nhà trường xem xét xử lý kỷ luật, từ nhắc nhở đến buộc thôi học tùy theo mức độ vi phạm.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "c1a22d8c00742886",
+      "935e407e3e52f788"
+    ],
+    "sources": [
+      {
+        "source": "18.-QD-ban-hanh-Quy-dinh-Co-van-hoc-tap.signed.signed.signed.signed.signed.pdf",
+        "page": 6
+      },
+      {
+        "source": "3.-Phu-luc-1-30122022-Signed-2.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "question": "Mình muốn hỏi là quá trình chuyển trường cho sinh viên diễn ra ra sao?",
+    "question_raw": "Thủ tục chuyển trường cho sinh viên được thực hiện như thế nào?",
+    "answer": "Hiệu trưởng trường chuyển đi ra quyết định cho chuyển trường, cấp bảng điểm và xác nhận hồ sơ cho sinh viên theo yêu cầu của trường tiếp nhận; Hiệu trưởng trường tiếp nhận ra quyết định thu nhận sinh viên, thực hiện công nhận các học phần đã tích lũy trên cơ sở đề xuất của Khoa/Bộ môn quản lý; Thời hạn giải quyết thủ tục chuyển trường không quá 15 ngày kể từ ngày nhận đơn.",
+    "type": "procedural",
+    "relevant_ids": [
+      "56a8cb200784d9bf"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "question": "Nếu bài thi bị mất nhưng sau đó tìm lại được, sinh viên có được tính thêm điểm không?",
+    "question_raw": "Nếu bài thi bị thất lạc nhưng sau đó tìm thấy, sinh viên có được chấm bổ sung điểm không?",
+    "answer": "GV chấm bổ sung và xác nhận điểm thi cho sinh viên.",
+    "type": "conditional",
+    "relevant_ids": [
+      "2bed0ff3ec32e52f"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "question": "Mấy khi nào sinh viên sẽ nhận được thông tin về các phương thức thi mới và quy định tổ chức thi học kỳ bắt đầu áp dụng từ thời điểm nào?",
+    "question_raw": "Khi nào thì các hình thức thi mới được thông báo tới sinh viên và quy chế tổ chức thi học kỳ có hiệu lực từ khi nào?",
+    "answer": "Các hình thức thi mới phải được thông báo tới sinh viên ít nhất 04 tuần trước khi tổ chức thi. Quy chế tổ chức thi học kỳ có hiệu lực kể từ ngày 03/02/2025 và áp dụng từ học kỳ 2 năm học 2024 - 2025.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "73a72bd92012bd35",
+      "b9cc1a3a7b1d4672"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 6
+      },
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question": "Phòng CTSV có vai trò gì trong việc quản lý tài sản và các đơn vị, tổ chức liên quan có thể hợp tác như thế nào để giúp đỡ sinh viên trong việc học tập và sinh hoạt?",
+    "question_raw": "Phòng CTSV có trách nhiệm gì trong việc quản lý tài sản và làm thế nào các đơn vị, tổ chức liên quan phối hợp để hỗ trợ sinh viên trong các vấn đề về học tập và sinh hoạt?",
+    "answer": "Phòng CTSV có trách nhiệm quản lý tài sản theo quy định của Nhà trường, bao gồm việc nhập kho, lưu hành, bảo quản và thanh lọc tài liệu. Đồng thời, Phòng cũng thực hiện kiểm kê định kỳ và đột xuất theo nhu cầu của đơn vị và yêu cầu của Nhà trường. Các đơn vị, tổ chức liên quan, như Khoa/Bộ môn, phối hợp trong công tác quản lý sinh viên, thi đua, khen thưởng, kỷ luật, cũng như cung cấp hỗ trợ cho sinh viên trong việc tìm kiếm cơ hội việc làm và giải quyết các khiếu nại, phản hồi về học tập và sinh hoạt.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "40840f2956c063db",
+      "4edf4fc9ce75545e"
+    ],
+    "sources": [
+      {
+        "source": "12.Quy-che-to-chuc-hoat-dong-cua-P.CTSV-theo-QD-515-ngay-8.9.2022.pdf",
+        "page": 13
+      },
+      {
+        "source": "12.Quy-che-to-chuc-hoat-dong-cua-P.CTSV-theo-QD-515-ngay-8.9.2022.pdf",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "question": "Tôi cần làm gì và cần có giấy tờ nào để được công nhận là sinh viên chính thức tại ĐHQG-HCM?",
+    "question_raw": "Để được công nhận là sinh viên chính thức tại ĐHQG-HCM, tôi cần chuẩn bị những giấy tờ gì và điều kiện nào phải đáp ứng?",
+    "answer": "Để được công nhận là sinh viên chính thức tại ĐHQG-HCM, bạn cần chuẩn bị các giấy tờ bao gồm: mẫu đơn MGIIP của nhà trường, bản photo công chứng giấy khai sinh của sinh viên, và giấy xác nhận của UBND cấp xã cho đối tượng học sinh, sinh viên có cha mẹ là công chức (đối với sinh viên dưới 18 tuổi). Ngoài ra, bạn cần phải có ít nhất 100% mức trình độ học vấn theo quy định của nhà nước để đảm bảo đủ điều kiện học tập tại trường.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "5df85cd0a72c553c",
+      "37ff2391cce1a97f"
+    ],
+    "sources": [
+      {
+        "source": "7.-TB.486-MGHP-04112014-thong-bao-P.CTSV_.pdf",
+        "page": 2
+      },
+      {
+        "source": "7.-TB.486-MGHP-04112014-thong-bao-P.CTSV_.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "question": "Ai là người thân được hưởng ưu đãi dành cho những người có công với cách mạng?",
+    "question_raw": "Thân nhân của ai được quy định về ưu đãi người có công với cách mạng?",
+    "answer": "Thân nhân của người có công với cách mạng theo quy định của pháp luật về ưu đãi người có công với cách mạng.",
+    "type": "factoid",
+    "relevant_ids": [
+      "cafa70baa1e4f932"
+    ],
+    "sources": [
+      {
+        "source": "26.Luat-BHYT-2008.pdf",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "question": "Khi nào thì kết quả bỏ phiếu trong cuộc họp được coi là có hiệu lực?",
+    "question_raw": "Kết quả biểu quyết trong hội nghị có giá trị khi nào?",
+    "answer": "Kết quả biểu quyết có giá trị khi được trên 1/2 số sinh viên tham dự đồng ý.",
+    "type": "factoid",
+    "relevant_ids": [
+      "8385a4d91bced76a"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "question": "Sinh viên theo chương trình 2+1 có thể nhận học bổng tối đa trong bao nhiêu học kỳ chính?",
+    "question_raw": "Sinh viên học chương trình liên kết 2+1 được xét học bổng tối đa bao nhiêu học kỳ chính?",
+    "answer": "Sinh viên được xét học bổng tối đa 04 học kỳ chính và 01 học kỳ hè theo đúng tiến độ chương trình đào tạo chuẩn của khóa trúng tuyển.",
+    "type": "factoid",
+    "relevant_ids": [
+      "d5a0447b49dc7a72"
+    ],
+    "sources": [
+      {
+        "source": "16.-Quy-dinh-xet-cap-hoc-bong-tai-Truong-DHQT-Signed-4.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "question": "Mình có thể tham gia vào các hoạt động ở địa phương hoặc các tổ chức xã hội nào để có thể nhận thêm điểm không?",
+    "question_raw": "Cách để tham gia các hoạt động cộng đồng tại địa phương hoặc các tổ chức xã hội để được cộng điểm là gì?",
+    "answer": "Tham gia các hoạt động cộng đồng tại địa phương hoặc các tổ chức xã hội khác (có minh chứng).",
+    "type": "procedural",
+    "relevant_ids": [
+      "a2afe9ba528f4ba2"
+    ],
+    "sources": [
+      {
+        "source": "4.-Phu-luc-II-Tieu-chi-va-Khung-DRL-Signed-3.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "question": "Mình cần làm thế nào để phản ánh về kết quả rèn luyện của mình nếu thấy có vấn đề?",
+    "question_raw": "Sinh viên cần làm gì để khiếu nại kết quả rèn luyện của mình nếu thấy có sai sót?",
+    "answer": "Sinh viên có quyền khiếu nại và bổ sung nếu kết quả đánh giá rèn luyện được công bố chưa chính xác, có thiếu sót hoặc được giải trình lý do để xem xét các nội dung bị trừ điểm.",
+    "type": "procedural",
+    "relevant_ids": [
+      "e50f5da991407c49"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 26
+      }
+    ]
+  },
+  {
+    "question": "Một học kỳ thì có bao nhiêu lần gặp gỡ giữa giáo viên hướng dẫn và sinh viên?",
+    "question_raw": "Họp CVHT với sinh viên được tổ chức bao nhiêu lần trong một học kỳ?",
+    "answer": "Ít nhất 1 lần/học kỳ.",
+    "type": "factoid",
+    "relevant_ids": [
+      "5505ea542cdee734"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "question": "Quyết định nào đã được phát hành để quy định cách đánh giá kết quả học tập và rèn luyện của sinh viên ở Đại học Quốc gia TP.HCM?",
+    "question_raw": "Quyết định nào ban hành quy chế đánh giá kết quả rèn luyện sinh viên tại Đại học Quốc gia Thành phố Hồ Chí Minh?",
+    "answer": "Quyết định số 964/QĐ-ĐHQG ngày 19/7/2019 của Giám đốc Đại học Quốc gia Thành phố Hồ Chí Minh.",
+    "type": "factoid",
+    "relevant_ids": [
+      "243ef45101246d4d"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "question": "Phòng ĐTĐH sẽ trả lời câu hỏi của sinh viên trong thời gian bao lâu?",
+    "question_raw": "P.ĐTĐH giải quyết thắc mắc của sinh viên trong bao lâu?",
+    "answer": "P.ĐTĐH nhận và giải quyết thắc mắc của sinh viên trong vòng 15 ngày làm việc kể từ ngày công bố.",
+    "type": "factoid",
+    "relevant_ids": [
+      "e3da532bc650e485"
+    ],
+    "sources": [
+      {
+        "source": "16.-Quy-dinh-xet-cap-hoc-bong-tai-Truong-DHQT-Signed-4.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "question": "Trường ĐHQT thường tổ chức lớp học trực tuyến như thế nào?",
+    "question_raw": "Trường ĐHQT có quy trình gì để tổ chức lớp học trực tuyến?",
+    "answer": "Trường ĐHQT tổ chức các lớp học theo phương thức trực tuyến khi đáp ứng các quy định hiện hành về ứng dụng công nghệ thông tin trong quản lý và tổ chức đào tạo qua mạng; có các giải pháp bảo đảm chất lượng và minh chứng về chất lượng tổ chức lớp học phương thức trực tuyến không thấp hơn chất lượng lớp học phương thức trực tiếp.",
+    "type": "procedural",
+    "relevant_ids": [
+      "abdd9481a52f9b50"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "question": "Nếu ba hoặc mẹ của một sinh viên được miễn giảm học phí theo quy định của ĐHQG-HCM, nhưng một trong hai người đang ở trong tù, thì sinh viên đó có được nhận miễn giảm học phí không?",
+    "question_raw": "Nếu cha mẹ của một sinh viên thuộc diện được miễn giảm học phí theo quy định của ĐHQG-HCM, nhưng một trong hai người đang chấp hành án phạt tù, thì sinh viên đó có được hưởng chế độ miễn giảm học phí không?",
+    "answer": "Sinh viên sẽ được hưởng chế độ miễn giảm học phí nếu cha hoặc mẹ của họ thuộc vào các trường hợp được quy định tại Điều 15 của Nghị định số 81/2021/NĐ-CP về miễn, giảm học phí, trong khi một trong hai người đang chấp hành án phạt tù hoặc đang trong các trường hợp khác nêu tại phụ lục của ĐHQG-HCM.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "d4bf401b04e44a9d",
+      "723d54510904494f"
+    ],
+    "sources": [
+      {
+        "source": "9.-QD688-MGHP-2024.pdf",
+        "page": 11
+      },
+      {
+        "source": "13.-Quy-dinh-chinh-sach-ho-tro-nguoi-hoc-khuyet-tat.-Signed-4.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "question": "Ai phụ trách làm việc với các Khoa và Bộ môn để cập nhật và điều chỉnh điểm thi vào hệ thống?",
+    "question_raw": "Ai là đơn vị phối hợp với các Khoa/Bộ môn trong việc cập nhật, điều chỉnh điểm thi vào phần mềm?",
+    "answer": "Phòng BĐCLGD&KT",
+    "type": "factoid",
+    "relevant_ids": [
+      "8905a860ee0812d6"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "question": "Giảng viên hướng dẫn có vai trò gì trong việc theo dõi kết quả đánh giá của sinh viên?",
+    "question_raw": "CVHT có nhiệm vụ gì trong việc theo dõi kết quả đánh giá của mình?",
+    "answer": "Tổng hợp, theo dõi kết quả đánh giá CVHT để làm cơ sở xét danh hiệu thi đua, khen thưởng, kỷ luật.",
+    "type": "factoid",
+    "relevant_ids": [
+      "352648e8312f9c3d"
+    ],
+    "sources": [
+      {
+        "source": "18.-QD-ban-hanh-Quy-dinh-Co-van-hoc-tap.signed.signed.signed.signed.signed.pdf",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "question": "ĐHQG-HCM có trách nhiệm gì trong việc hỗ trợ sinh viên?",
+    "question_raw": "Nhiệm vụ của ĐHQG-HCM trong công tác sinh viên là gì?",
+    "answer": "Quyền lợi tham chiếu: xây dựng đúng tình huống chung, chiến lược, quy hoạch, kế hoạch; xây dựng đúng và bản hành quy chế, quy định, tiêu chuẩn, định mức, hướng dẫn; chỉ đạo, giám sát, kiểm tra, đánh giá việc thực hiện CTSV của các CSDT và TTQLKTX.",
+    "type": "factoid",
+    "relevant_ids": [
+      "166d4f64ad609bb7"
+    ],
+    "sources": [
+      {
+        "source": "20.-2019-Quy-che-CTSV-DHQG-HCM.pdf",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "question": "Các bước để sinh viên nhận được phần thưởng là gì?",
+    "question_raw": "Thủ tục để sinh viên được khen thưởng bao gồm những bước nào?",
+    "answer": "Căn cứ vào thành tích đạt được trong học tập và rèn luyện của SV, các lớp SV tiến hành lập danh sách kèm theo bản thành tích cá nhân và tập thể lớp, có xác nhận của CVHT, đề nghị lên khoa xem xét; Khoa hoặc đơn vị phụ trách công tác sinh viên tổ chức họp, xét và đề nghị Hội đồng khen thưởng và kỷ luật sinh viên cấp trường; Phòng CTSV tổng hợp hồ sơ khen thưởng để trình Hội đồng thi đua, khen thưởng và kỷ luật SV Trường tổ chức họp xét.",
+    "type": "procedural",
+    "relevant_ids": [
+      "c170d3282107ba91"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "question": "Nếu cán bộ coi thi đến muộn, thì sẽ bị xử lý như thế nào?",
+    "question_raw": "Hình thức kỷ luật nào được áp dụng cho cán bộ coi thi nếu họ đến chậm giờ quy định?",
+    "answer": "Khiển trách",
+    "type": "factoid",
+    "relevant_ids": [
+      "6da69e1cb5181085"
+    ],
+    "sources": [
+      {
+        "source": "17.-Quy-che_To-chuc-thi-HK_Tr-Tiep.ban-hanh_05.01.25-Signed-8.pdf",
+        "page": 34
+      }
+    ]
+  },
+  {
+    "question": "Mình cần phải làm gì để nộp bài thiết kế đúng hạn trong khóa học này?",
+    "question_raw": "Sinh viên cần làm gì để hoàn thành đúng thời gian thiết kế của khóa học?",
+    "answer": "Đăng ký học phần ở từng học kỳ một cách hợp lý để có thể hoàn thành đúng thời gian thiết kế của khóa học.",
+    "type": "factoid",
+    "relevant_ids": [
+      "f3428840218212ea"
+    ],
+    "sources": [
+      {
+        "source": "18.-QD-ban-hanh-Quy-dinh-Co-van-hoc-tap.signed.signed.signed.signed.signed.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "question": "Trường có những chương trình nào để hỗ trợ sức khỏe cho sinh viên?",
+    "question_raw": "Nhà trường có những hoạt động nào để chăm sóc sức khỏe cho sinh viên?",
+    "answer": "Tham mưu Ban Giám hiệu nhà trường thành lập đội ngũ y bác sĩ tư vấn sức khỏe thể năng, đội ngũ tư vấn viên tâm lý tư vấn sức khỏe tinh thần cho SV; Tham mưu Ban Giám hiệu lập sổ theo dõi đánh giá sức khỏe, thể lực SV, tuyên truyền tổ chức kiểm tra sức khỏe định kỳ, phối hợp cơ quan y tế tổ chức tiêm chủng cho SV có nhu cầu.",
+    "type": "factoid",
+    "relevant_ids": [
+      "2afacfd699cda6a9"
+    ],
+    "sources": [
+      {
+        "source": "12.Quy-che-to-chuc-hoat-dong-cua-P.CTSV-theo-QD-515-ngay-8.9.2022.pdf",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "question": "Nếu một bạn sinh viên có khuyết tật cần giúp đỡ trong việc học, thì ai sẽ là người giúp theo dõi và xem xét tình hình học tập của bạn ấy?",
+    "question_raw": "Nếu một sinh viên khuyết tật cần hỗ trợ học tập, thì ai sẽ phối hợp để theo dõi và nắm bắt tình hình học tập của họ?",
+    "answer": "Các Khoa/Bộ môn, cố vấn học tập sẽ phối hợp với Phòng Công tác Sinh viên, các đơn vị quản lý đào tạo trong việc theo dõi, nắm bắt tình hình học tập của người khuyết tật để kịp thời hỗ trợ.",
+    "type": "conditional",
+    "relevant_ids": [
+      "49067232fef6c975"
+    ],
+    "sources": [
+      {
+        "source": "13.-Quy-dinh-chinh-sach-ho-tro-nguoi-hoc-khuyet-tat.-Signed-4.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "question": "Trường mình có những dịch vụ gì dành cho sinh viên vậy?",
+    "question_raw": "Các dịch vụ nào được tổ chức cho sinh viên tại Đại học Quốc tế?",
+    "answer": "Các dịch vụ cho sinh viên như: internet, điện thoại, nhà để xe, sân chơi, bãi tập, điểm sinh hoạt văn hóa, văn nghệ,...",
+    "type": "factoid",
+    "relevant_ids": [
+      "5ca618925cabc6e0"
+    ],
+    "sources": [
+      {
+        "source": "20.-2019-Quy-che-CTSV-DHQG-HCM.pdf",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "question": "Điểm TOEIC tối thiểu mà mình cần đạt là bao nhiêu vậy?",
+    "question_raw": "Thang điểm TOEIC tối thiểu để đạt yêu cầu là bao nhiêu?",
+    "answer": "Thang điểm TOEIC tối thiểu để đạt yêu cầu là 450.",
+    "type": "factoid",
+    "relevant_ids": [
+      "b8c57ef0585ce6fc"
+    ],
+    "sources": [
+      {
+        "source": "25.-QD1342_220930_QD-ban-hanh-Quy-che-dao-tao-trinh-odo-DH-upload.pdf",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "question": "Cố vấn học tập tại Đại học Quốc tế có những yêu cầu và quyền lợi nào trong công việc của họ?",
+    "question_raw": "Cố vấn học tập (CVHT) tại Đại học Quốc tế được quy định những tiêu chuẩn và quyền lợi gì trong công tác của họ?",
+    "answer": "Theo quy định, CVHT phải đáp ứng các điều kiện và tiêu chuẩn cụ thể để thực hiện công việc cố vấn học tập cho sinh viên đại học chính quy. Bên cạnh đó, họ còn được hưởng phụ cấp và giảm trừ số tiết theo Quy chế Chi tiêu nội bộ, và mức hưởng quyền lợi thực tế sẽ dựa vào kết quả đánh giá CVHT, cũng như là tiêu chuẩn để xét thi đua, khen thưởng trong năm học. Những CVHT hoàn thành xuất sắc nhiệm vụ sẽ được xem xét để khen thưởng theo quy định của Trường.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "522cc6c04531a65c",
+      "ae9de533749048ec"
+    ],
+    "sources": [
+      {
+        "source": "18.-QD-ban-hanh-Quy-dinh-Co-van-hoc-tap.signed.signed.signed.signed.signed.pdf",
+        "page": 3
+      },
+      {
+        "source": "18.-QD-ban-hanh-Quy-dinh-Co-van-hoc-tap.signed.signed.signed.signed.signed.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "question": "Sinh viên được miễn hoặc giảm học phí có nhận được hỗ trợ cho các khoản chi khác liên quan đến học tập không?",
+    "question_raw": "Nếu sinh viên thuộc đối tượng miễn, giảm học phí thì có được hỗ trợ chi phí học tập không?",
+    "answer": "Điều 1. Đối tượng miễn, giảm học phí",
+    "type": "conditional",
+    "relevant_ids": [
+      "f7231cc41c300a85"
+    ],
+    "sources": [
+      {
+        "source": "9.-QD688-MGHP-2024.pdf",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "question": "Ai sẽ được giảm từ 20% đến 30% học phí ở trường?",
+    "question_raw": "Đối tượng nào được hỗ trợ 20% - 30% học phí tại trường?",
+    "answer": "sinh viên là con cán bộ viên chức – Người lao động đang làm việc trong trường.",
+    "type": "factoid",
+    "relevant_ids": [
+      "13fccb6cc7f24f36"
+    ],
+    "sources": [
+      {
+        "source": "9.-QD688-MGHP-2024.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "question": "Ai sẽ chịu trách nhiệm cập nhật điểm thi của sinh viên để phục vụ cho việc xét kết quả rèn luyện và nếu có vấn đề với kết quả đó, thì quy trình giải quyết sẽ diễn ra ra sao?",
+    "question_raw": "Khi nào và ai là người có trách nhiệm đảm bảo cập nhật điểm thi của sinh viên để phục vụ cho việc đánh giá kết quả rèn luyện, và nếu có khiếu nại về kết quả rèn luyện, quá trình giải quyết sẽ diễn ra như thế nào?",
+    "answer": "Phòng Đào tạo Đại học và Phòng Hợp tác Đào tạo Nước ngoài có trách nhiệm đảm bảo việc cung cấp và cập nhật kết quả học tập của sinh viên đúng thời gian quy định. Giảng viên cũng phải nộp điểm thi và lên điểm thi học kỳ đúng thời gian để tiến độ đánh giá kết quả rèn luyện được thực hiện theo kế hoạch chung của Trường. Nếu có khiếu nại chưa thống nhất về kết quả rèn luyện, Hội nghị cấp lớp sẽ xem xét và xử lý khiếu nại này một cách công khai trên hệ thống đánh giá kết quả rèn luyện trực tuyến và ghi nhận trong biên bản họp.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "5d502ee8b8a31539",
+      "e942d8ea7546b03b"
+    ],
+    "sources": [
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 28
+      },
+      {
+        "source": "Quy-che-CTSV-theo-QD-967-12.2022-Signed-2.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "question": "Mức tiền tối đa để tính tiền bảo hiểm y tế là bao nhiêu lần lương tối thiểu?",
+    "question_raw": "Mức tiền công tối đa để tính mức đóng bảo hiểm y tế là bao nhiêu lần mức lương tối thiểu?",
+    "answer": "Mức tiền công, tiền lương tối đa để tính mức đóng bảo hiểm y tế là 20 lần mức lương tối thiểu.",
+    "type": "factoid",
+    "relevant_ids": [
+      "21e2fa6c68edf961"
+    ],
+    "sources": [
+      {
+        "source": "26.Luat-BHYT-2008.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "question": "Để chuyển sang ngành khác, mình cần đáp ứng những yêu cầu gì?",
+    "question_raw": "Điều kiện để được chuyển ngành là gì?",
+    "answer": "Đạt điều kiện trúng tuyển của chương trình, ngành đào tạo trong cùng khóa tuyển sinh và được sự đồng ý của trưởng các đơn vị chuyên môn phụ trách chương trình, ngành đào tạo, và của Hiệu trưởng.",
+    "type": "factoid",
+    "relevant_ids": [
+      "8694059f4707cb8d"
+    ],
+    "sources": [
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "question": "Những trách nhiệm nào mà người tham gia bảo hiểm y tế cần phải thực hiện?",
+    "question_raw": "Người tham gia bảo hiểm y tế cần thực hiện những nghĩa vụ gì?",
+    "answer": "Đóng bảo hiểm y tế đầy đủ, đúng thời hạn. Giao thẻ bảo hiểm y tế cho người tham gia bảo hiểm y tế. Cung cấp đầy đủ, chính xác thông tin, tài liệu có liên quan đến trách nhiệm thực hiện bảo hiểm y tế của người sử dụng lao động, của đại diện cho người tham gia bảo hiểm y tế khi có yêu cầu của tổ chức bảo hiểm y tế, người lao động hoặc đại diện của người lao động. Chấp hành việc thanh tra, kiểm tra về việc thực hiện các quy định của pháp luật về bảo hiểm y tế.",
+    "type": "factoid",
+    "relevant_ids": [
+      "6f4d40863ceb1fc3"
+    ],
+    "sources": [
+      {
+        "source": "26.Luat-BHYT-2008.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "question": "Sinh viên có khuyết tật mà hoàn thành đủ các yêu cầu của chương trình học thì có nhận được bằng tốt nghiệp không?",
+    "question_raw": "Nếu một sinh viên khuyết tật đáp ứng các yêu cầu chuẩn đầu ra của chương trình đào tạo thì có được cấp bằng tốt nghiệp không?",
+    "answer": "Hiệu trưởng căn cứ vào kết quả học tập, hoạt động giáo dục của người khuyết tật đáp ứng được các yêu cầu chuẩn đầu ra của chương trình đào tạo để xét và cấp bằng tốt nghiệp.",
+    "type": "conditional",
+    "relevant_ids": [
+      "8acbc50896d80404"
+    ],
+    "sources": [
+      {
+        "source": "13.-Quy-dinh-chinh-sach-ho-tro-nguoi-hoc-khuyet-tat.-Signed-4.pdf",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "question": "Ai phụ trách việc quản lý bảo hiểm y tế ở địa phương, và những nghĩa vụ nào mà người tham gia bảo hiểm y tế cần thực hiện để bảo vệ quyền lợi của mình?",
+    "question_raw": "Ai là người có trách nhiệm thực hiện quản lý nhà nước về bảo hiểm y tế tại địa phương và những nghĩa vụ nào mà người tham gia bảo hiểm y tế cần thực hiện để đảm bảo quyền lợi của mình?",
+    "answer": "Ủy ban nhân dân các cấp có trách nhiệm thực hiện quản lý nhà nước về bảo hiểm y tế tại địa phương. Người tham gia bảo hiểm y tế cần phải đóng bảo hiểm y tế đầy đủ, đúng thời hạn, giao thẻ bảo hiểm y tế cho người tham gia, cung cấp đầy đủ thông tin có liên quan và chấp hành việc thanh tra, kiểm tra về thực hiện các quy định pháp luật về bảo hiểm y tế.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "485f2c04398ad67c",
+      "6f4d40863ceb1fc3"
+    ],
+    "sources": [
+      {
+        "source": "26.Luat-BHYT-2008.pdf",
+        "page": 3
+      },
+      {
+        "source": "26.Luat-BHYT-2008.pdf",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "question": "Liệu các yêu cầu đầu ra của chương trình học có cần phải liên kết với các chứng chỉ ngoại ngữ không, và làm sao để bảo đảm sự kết nối giữa các chương trình đào tạo khác nhau?",
+    "question_raw": "Các tiêu chuẩn đầu ra của chương trình đào tạo có cần phải liên thông với các chứng chỉ ngoại ngữ không, và làm thế nào để đảm bảo tính liên thông giữa các chương trình đào tạo khác nhau?",
+    "answer": "Các tiêu chuẩn đầu ra của chương trình đào tạo cần phải cụ thể hóa một cách đầy đủ và rõ nét, bao gồm cả các yêu cầu về chứng chỉ ngoại ngữ tương ứng với khung năng lực ngoại ngữ. Đồng thời, việc đảm bảo tính liên thông giữa các chương trình đào tạo có thể được thực hiện thông qua việc liên kết giữa các học phần và các thành phần trong chương trình đào tạo, nhất là giữa các chương trình cùng nhóm ngành hoặc cùng lĩnh vực.",
+    "type": "multi_hop",
+    "relevant_ids": [
+      "241e44787ac54d3c",
+      "ddb9e6c277906be0"
+    ],
+    "sources": [
+      {
+        "source": "25.-QD1342_220930_QD-ban-hanh-Quy-che-dao-tao-trinh-odo-DH-upload.pdf",
+        "page": 43
+      },
+      {
+        "source": "15.-QD-719-6.12.2021_Quy-che-Hoc-vu-DH-Quoc-te-2021.signed-1.signed.signed.signed.signed-2.pdf",
+        "page": 5
+      }
+    ]
+  }
+]

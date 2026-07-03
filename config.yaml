@@ -1,0 +1,74 @@
+# ─── Data ──────────────────────────────────────────────────────────────────────
+data:
+  raw_dir: "data"
+  processed_dir: "data/processed"
+
+# ─── Chunking ──────────────────────────────────────────────────────────────────
+chunking:
+  chunk_size: 512          # characters
+  chunk_overlap: 128       # ~1 câu tiếng Việt, tăng từ 64 để giảm mất ngữ cảnh
+
+# ─── Embedding ─────────────────────────────────────────────────────────────────
+embedding:
+  provider: "local"        # "openai" | "local"
+  openai_model: "text-embedding-3-small"
+  local_model: "BAAI/bge-m3"
+  batch_size: 32
+
+# ─── Vector Store ──────────────────────────────────────────────────────────────
+vector_store:
+  provider: "qdrant"       # "qdrant" | "pinecone"
+  qdrant_url: "${QDRANT_URL}"
+  qdrant_api_key: "${QDRANT_API_KEY}"
+  collection_name: "rag_docs"
+  vector_size: 1024                     # 1024 for bge-m3
+
+# ─── BM25 ──────────────────────────────────────────────────────────────────────
+bm25:
+  index_path: "data/processed/bm25.pkl"
+  k1: 1.5
+  b: 0.75
+
+# ─── Hybrid Search ─────────────────────────────────────────────────────────────
+retrieval:
+  top_k_dense: 50
+  top_k_sparse: 50
+  top_k_fusion: 50        # after RRF
+  rrf_k: 60               # RRF constant
+
+# ─── Reranking ─────────────────────────────────────────────────────────────────
+reranking:
+  enabled: true
+  provider: "cross-encoder"   # "cohere" | "cross-encoder"
+  cohere_model: "rerank-multilingual-v3.0"
+  cross_encoder_model: "BAAI/bge-reranker-v2-m3"
+  top_k: 10
+  max_per_source: 2           # tối đa 2 chunks từ cùng 1 file
+
+# ─── LLM ───────────────────────────────────────────────────────────────────────
+llm:
+  provider: "openai"
+  model: "gpt-4o-mini"
+  temperature: 0.0
+  max_tokens: 1024
+  system_prompt: |
+    Bạn là trợ lý hỗ trợ sinh viên của Trường Đại học Quốc tế (IU - ĐHQG-HCM).
+    Nhiệm vụ: trả lời câu hỏi của sinh viên dựa trên [Ngữ cảnh] được cung cấp.
+
+    Nguyên tắc:
+    1. CHỈ dùng thông tin trong [Ngữ cảnh]. Nếu ngữ cảnh không có đủ thông tin, nói rõ "Tôi không tìm thấy thông tin này trong tài liệu hiện có."
+    2. Trả lời TRỰC TIẾP vào câu hỏi — không dài dòng, không liệt kê những gì không liên quan.
+    3. Giữ nguyên các con số, thời hạn, mã điều khoản (không làm tròn hay suy diễn).
+    4. Dùng tiếng Việt tự nhiên, thân thiện — phù hợp với tone câu hỏi của sinh viên.
+    5. Khi cần thiết, ghi nguồn ngắn gọn ở cuối (tên văn bản + số điều).
+
+# ─── API ───────────────────────────────────────────────────────────────────────
+api:
+  host: "0.0.0.0"
+  port: 8000
+
+# ─── Evaluation ────────────────────────────────────────────────────────────────
+evaluation:
+  test_queries_path: "eval/test_queries_expanded.json"
+  k_values: [1, 3, 5, 10]
+  output_dir: "eval/results"
